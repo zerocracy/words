@@ -17,7 +17,7 @@ Once 1) your [pull request][pull requests] is **merged**,
   or 3) your [issue][issues] is **accepted**
   ([labeled][labels] as a bug or enhancement),
   you [earn] a few points.
-Each point is equal to one US dollar, debited to your Zerocracy account.
+Each point is equal to one US dollar, credited to your Zerocracy account.
 You can [withdraw] your funds at any time to
   your [USDT][USDT] in [ERC-20][ERC-20] address.
 
