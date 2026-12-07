@@ -28,13 +28,6 @@ We don't estimate the number of hours required for each task.
 Instead, Zerocracy operates on the [principle][PDD] that any task should be
   small enough to complete in under an hour,
   and we pay nearly the same amount for every task.
-If a task turns out to be larger, the developer
-  is [encouraged][quality-vs-speed] to complete a minimal,
-  meaningful slice of work
-  and leave the remaining pieces as TO-DO [puzzles][PDD] in the code.
-After the merge, our system [automatically][0pdd] scans the repository,
-  detects newly created [puzzles][PDD], and converts them into
-  new separate [tasks][microtasking].
 This way, task size stays consistent, developers stay productive,
   and payments remain predictable and fair.
 
@@ -77,15 +70,24 @@ TBD...
 <br/>
 TBD...
 
+-->
+
 **What If a Task Takes Longer than Expected?**
 <br/>
-TBD...
+If a task turns out to be larger, the developer
+  is [encouraged][quality-vs-speed] to complete a minimal,
+  meaningful slice of work
+  and leave the remaining pieces as TO-DO [puzzles][PDD] in the code.
+After the merge, our system [automatically][0pdd] scans the repository,
+  detects newly created [puzzles][PDD], and converts them into
+  new separate [tasks][microtasking].
 
-**How Does Zerocracy Pay for Not Coding Activities?**
+**Which Contributions Can Earn Points Without a Code Change?**
 <br/>
-TBD...
-
--->
+Two examples in the [earning guide] are a submitted code review and an issue
+  the project accepts by labeling it as a bug or enhancement.
+The project's [bylaws][how it works] determine the points for a contribution.
+A funded project can convert those points into payments.
 
 **Can I Bring My Existing Team to Zerocracy?**
 <br/>
@@ -145,3 +147,6 @@ However, if you have a reasonably big team, we can create an integration
 [static analysis]: https://www.yegor256.com/2018/01/16/educational-aspect-of-static-analysis.html
 [4builds]: https://www.yegor256.com/2025/04/12/four-builds.html
 [quality]: https://www.yegor256.com/2017/12/26/software-quality-formula.html
+
+[earning guide]: https://www.zerocracy.com/how-to-earn
+[how it works]: https://www.zerocracy.com/how-it-works
