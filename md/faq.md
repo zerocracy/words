@@ -105,12 +105,13 @@ This lets you combine your internal team with vetted
 
 **Does Zerocracy Have Access to the Source Code?**
 <br/>
-No, we don't.
-The [judges-action] plugin that you integrate into your [GitHub] repository
-  collects information about your issues and pull requests,
-  but not your source code.
-You can check how the plugin works,
-  since its source code is [openly hosted][judges-action] on GitHub.
+The [judges-action] plugin runs inside your GitHub Actions workflow.
+For private repositories, its access depends on the repositories and
+  permissions you grant to the GitHub token in that workflow.
+The built-in judges collect activity such as issues and pull requests.
+For example, the [file-count judge] reads the repository's [Git tree]
+  and counts file entries without downloading their contents.
+You can inspect the enabled judges in [the action's source][judges-action].
 
 **Can Zerocracy Work with GitLab and JIRA?**
 <br/>
@@ -118,6 +119,8 @@ At the moment Zerocracy only works with GitHub-based projects.
 However, if you have a reasonably big team, we can create an integration
   between your task tracker and Zerocracy.
 
+[file-count judge]: https://github.com/zerocracy/judges-action/blob/master/judges/dimensions-of-terrain/total_files.rb
+[Git tree]: https://docs.github.com/en/rest/git/trees#get-a-tree
 [GitHub]: https://github.com
 [ChatGPT]: https://chatgpt.com
 [DeepSeek]: https://deepseek.com
