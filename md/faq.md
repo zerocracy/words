@@ -68,11 +68,13 @@ This rapid, [continuous][4builds] feedback loop results
   in higher overall [quality],
   fewer defects, and a healthier, more maintainable codebase.
 
-<!--
-**What Fees or Commissions Does Zerocracy Charge?**
+**Does Zerocracy Take a Commission on Contributor Payments?**
 <br/>
-TBD...
+No. When you fund a project, Zerocracy converts earned points into payments
+  and transfers the money from your Zerocracy account to the contributor's
+  account without deducting a commission. See [How It Works][payments].
 
+<!--
 **How Does Zerocracy Track Work Progress?**
 <br/>
 TBD...
@@ -124,6 +126,7 @@ However, if you have a reasonably big team, we can create an integration
 [Claude]: https://claude.ai
 [Zerocracy]: https://www.yegor256.com/2018/03/21/zerocracy-announcement.html
 [Telegram chat]: https://t.me/zerocracy
+[payments]: https://www.zerocracy.com/how-it-works
 [microtasking]: https://www.yegor256.com/2017/11/28/microtasking.html
 [monetary rewards]: https://www.yegor256.com/2014/09/24/why-monetary-awards-dont-work.html
 [measurable]: https://www.yegor256.com/2020/06/23/individual-performance-metrics.html
