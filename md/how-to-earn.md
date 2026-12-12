@@ -9,6 +9,15 @@ Simply jump into any of their GitHub repositories and start
   submitting [pull requests] or [bug reports].
 There's no need to onboard, attend [meetings], or discuss requirements.
 
+Before opening a pull request, find the issue your change addresses in the
+  project's GitHub repository.
+If you found an unreported bug, [report it][bug reports] first.
+Use the issue number as your [branch name].
+For issue #479, run `git switch -c 479` and check that
+  `git branch --show-current` prints `479`. Push that branch to your fork
+  and open the pull request from it.
+A branch name outside this convention can cost you contribution points.
+
 Our management style is very [similar] to what you might find
   in open source projects—but with [monetary] rewards.
 
@@ -41,3 +50,4 @@ Start working and you'll figure out for yourself which products pay
 [USDT]: https://en.wikipedia.org/wiki/Tether_(cryptocurrency)
 [withdraw]: https://www.zerocracy.com/tether/withdraw
 [right place]: https://www.yegor256.com/2014/10/29/how-much-do-you-cost.html
+[branch name]: https://www.yegor256.com/2014/04/15/github-guidelines.html#2-branch
