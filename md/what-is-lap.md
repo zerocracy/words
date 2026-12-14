@@ -18,9 +18,17 @@ The higher the value of **anger**, the more severely we punish mistakes, for exa
 If you want to discipline your team, increase the anger.
 
 The higher the value of **paranoia**, the higher the quality bar, for example
-  we demand shorter pull requests
+  we expect pull requests within a narrower size range
   and
   more than one code review per pull request.
+
+The [code contribution rule] counts additions plus deletions as hits of code.
+At paranoia 2, the first size penalties apply below 20 or above 200 hits.
+At paranoia 4, the range narrows to 40 through 100 hits.
+A change with 20 additions and 10 deletions falls below the new minimum.
+Consider the size of routine fixes before raising paranoia.
+
+[code contribution rule]: https://github.com/zerocracy/fbe/blob/master/assets/bylaws/code-contribution-was-rewarded.fe.liquid
 
 When you start a project, we suggest using higher values of love.
 When the project is running at full speed, lower the love and increase the anger.
