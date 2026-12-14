@@ -27,10 +27,16 @@ Even if you don't, the **gamification** alone will significantly
 
 Here's how it works:
 
-1. You create an [account][baza] and get a token;
-1. You create a new GitHub Actions [workflow][judges-action];
-1. The workflow publishes points earned by each programmer;
-1. [Zerocrat][0crat] on GitHub informs programmers when they [score].
+1. You create an [account][baza] and get a token.
+1. You add the [example workflow][judges-action] to one of your repositories.
+1. The judges collect activity from the repositories you list and
+   save the results in a factbase file, such as `foo.fb`.
+1. [Pages Action][pages-action] reads the same file and builds the
+   team's report, `foo-vitals.html`.
+1. The deployment step publishes the report to the `gh-pages` branch.
+   Enable [GitHub Pages][github-pages] for that branch so the team can read it.
+
+[Zerocrat][0crat] also informs programmers on GitHub when they [score].
 
 By default, programmers only earn points through gamification.
 But if you want them to get real cash as well,
@@ -48,6 +54,8 @@ Still have questions? Read our [FAQ].
 [baza]: https://www.zerocracy.com/dash
 [cfp]: https://www.zerocracy.com/cfp
 [judges-action]: https://github.com/zerocracy/judges-action
+[pages-action]: https://github.com/zerocracy/pages-action
+[github-pages]: https://pages.github.com/
 [effect]: https://www.yegor256.com/2014/09/24/why-monetary-awards-dont-work.html
 [0crat]: https://github.com/0crat
 [emotions]: https://www.yegor256.com/2020/12/29/metric-for-emotions.html
