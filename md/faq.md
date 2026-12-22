@@ -10,8 +10,8 @@ You can simply ask your favorite AI assistant,
   and it will explain our business model in clear,
   simple terms tailored to your needs.
 
-**Why Does Zerocracy Use Microtasking Instead of Hourly Billing?**
-<br/>
+## Why Does Zerocracy Use Microtasking Instead of Hourly Billing?
+
 We use [microtasking] because [monetary rewards] tied directly to tangible,
   [measurable] contributions motivate developers
   far more effectively than [paying for time][slavery].
@@ -22,8 +22,8 @@ By distributing the project budget based
 At the same time, this approach eliminates the inefficiencies of hourly
   billing and ultimately [reduces][billing] the overall project [cost].
 
-**How Does Zerocracy Know How Much to Pay per Task?**
-<br/>
+## How Does Zerocracy Know How Much to Pay per Task?
+
 We don't estimate the number of hours required for each task.
 Instead, Zerocracy operates on the [principle][PDD] that any task should be
   small enough to complete in under an hour,
@@ -38,8 +38,8 @@ After the merge, our system [automatically][0pdd] scans the repository,
 This way, task size stays consistent, developers stay productive,
   and payments remain predictable and fair.
 
-**How Are Budgets Controlled on Zerocracy Projects?**
-<br/>
+## How Are Budgets Controlled on Zerocracy Projects?
+
 We control budgets by monitoring the number
   of completed [microtasks][microtasking],
   the amount of technical debt captured as [puzzles][PDD],
@@ -54,8 +54,8 @@ Think of Zerocracy as [Uber] for programmers:
   the work moves forward only when you choose to invest,
   and you remain in full control of how much you spend.
 
-**How Does Zerocracy Ensure Task Quality?**
-<br/>
+## How Does Zerocracy Ensure Task Quality?
+
 From a quality-control perspective, Zerocracy projects rely on
   the same proven practices used in any professional software project.
 We encourage teams to apply unit testing, style checks, [static analysis],
@@ -87,8 +87,8 @@ TBD...
 
 -->
 
-**Can I Bring My Existing Team to Zerocracy?**
-<br/>
+## Can I Bring My Existing Team to Zerocracy?
+
 Absolutely.
 You can bring your existing development team to Zerocracy at any time.
 A simple way to start is by using Zerocracy for gamification and visibility.
@@ -103,8 +103,8 @@ Freelancers will apply by signing an NDA, and you can onboard
 This lets you combine your internal team with vetted
   external talent in a seamless, controlled way.
 
-**Does Zerocracy Have Access to the Source Code?**
-<br/>
+## Does Zerocracy Have Access to the Source Code?
+
 No, we don't.
 The [judges-action] plugin that you integrate into your [GitHub] repository
   collects information about your issues and pull requests,
@@ -112,8 +112,8 @@ The [judges-action] plugin that you integrate into your [GitHub] repository
 You can check how the plugin works,
   since its source code is [openly hosted][judges-action] on GitHub.
 
-**Can Zerocracy Work with GitLab and JIRA?**
-<br/>
+## Can Zerocracy Work with GitLab and JIRA?
+
 At the moment Zerocracy only works with GitHub-based projects.
 However, if you have a reasonably big team, we can create an integration
   between your task tracker and Zerocracy.
