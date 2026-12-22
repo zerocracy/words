@@ -20,7 +20,7 @@ If you want to discipline your team, increase the anger.
 The higher the value of **paranoia**, the higher the quality bar, for example
   we demand shorter pull requests
   and
-  more than one code review per pull request.
+  allow less time to earn the bonus for fixing a bug quickly.
 
 When you start a project, we suggest using higher values of love.
 When the project is running at full speed, lower the love and increase the anger.
