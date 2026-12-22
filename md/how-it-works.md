@@ -44,7 +44,7 @@ Still have questions? Read our [FAQ].
 
 [measure-or-not]: https://www.yegor256.com/2020/06/23/individual-performance-metrics.html
 [vitals]: https://www.eolang.org/zerocracy/objectionary-vitals.html
-[reward]: https://github.com/objectionary/eo/pull/3457#issuecomment-2455183697
+[reward]: https://github.com/objectionary/eo/pull/4552#issuecomment-3332086745
 [baza]: https://www.zerocracy.com/dash
 [cfp]: https://www.zerocracy.com/cfp
 [judges-action]: https://github.com/zerocracy/judges-action
