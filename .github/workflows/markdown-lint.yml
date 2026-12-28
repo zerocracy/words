@@ -12,3 +12,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: DavidAnson/markdownlint-cli2-action@v25
+        with:
+          # The NDA is an interpolated agreement without a page heading.
+          globs: |
+            *.{md,markdown}
+            md/*.md
+            #md/nda.md
