@@ -21,9 +21,15 @@ Each point is equal to one US dollar, debited to your Zerocracy account.
 You can [withdraw] your funds at any time to
   your [USDT][USDT] in [ERC-20][ERC-20] address.
 
-How many points you earn per contribution depends on several factors.
-Start working and you'll figure out for yourself which products pay
-  more and faster.
+A review can affect the author's points, too.
+For example, take a merged change with 60 additions, 40 deletions,
+  and no review comments.
+With love, anger, and paranoia all set to 2, the standard
+  [contribution rule] gives the author 21 points with one review.
+Without a review it deducts 16 points, leaving 5.
+Your project's rules may differ.
+
+[contribution rule]: https://github.com/zerocracy/fbe/blob/master/assets/bylaws/code-contribution-was-rewarded.fe.liquid
 
 [issues]: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
 [labels]: https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels
