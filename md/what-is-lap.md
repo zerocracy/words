@@ -10,6 +10,13 @@ The higher the **love**, the more rewards we give for doing good, for example
   for reviewing pull requests.
 If you want your team to move **faster** and deliver **more**, increase the love.
 
+For example, the [enhancement rule] gives the person who suggests an
+  accepted enhancement six points for each level of love.
+Raising love from 1 to 2 changes that bonus from 6 to 12 points.
+At love 0, this particular bonus disappears.
+
+[enhancement rule]: https://github.com/zerocracy/fbe/blob/master/assets/bylaws/enhancement-suggestion-was-rewarded.fe.liquid
+
 The higher the value of **anger**, the more severely we punish mistakes, for example
   for submitting too long pull requests,
   for taking too much time to resolve issues,
