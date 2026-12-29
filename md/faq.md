@@ -72,8 +72,8 @@ TBD...
 
 -->
 
-**What If a Task Takes Longer than Expected?**
-<br/>
+## What If a Task Takes Longer than Expected?
+
 If a task turns out to be larger, the developer
   is [encouraged][quality-vs-speed] to complete a minimal,
   meaningful slice of work
@@ -82,8 +82,8 @@ After the merge, our system [automatically][0pdd] scans the repository,
   detects newly created [puzzles][PDD], and converts them into
   new separate [tasks][microtasking].
 
-**Which Contributions Can Earn Points Without a Code Change?**
-<br/>
+## Which Contributions Can Earn Points Without a Code Change?
+
 Two examples in the [earning guide] are a submitted code review and an issue
   the project accepts by labeling it as a bug or enhancement.
 The project's [bylaws][how it works] determine the points for a contribution.
