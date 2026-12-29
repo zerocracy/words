@@ -12,6 +12,10 @@ There's no need to onboard, attend [meetings], or discuss requirements.
 Our management style is very [similar] to what you might find
   in open source projects—but with [monetary] rewards.
 
+To submit a code review, open the **Files changed** tab on another contributor's
+  pull request and [submit your review][code reviews] there.
+Zerocracy checks for submitted reviews after the pull request is closed or merged.
+
 Once 1) your [pull request][pull requests] is **merged**,
   2) you have [submitted][code reviews] a **code review**,
   or 3) your [issue][issues] is **accepted**
@@ -20,10 +24,6 @@ Once 1) your [pull request][pull requests] is **merged**,
 Each point is equal to one US dollar, debited to your Zerocracy account.
 You can [withdraw] your funds at any time to
   your [USDT][USDT] in [ERC-20][ERC-20] address.
-
-To submit a code review, open the **Files changed** tab on another contributor's
-  pull request and [submit your review][code reviews] there.
-Zerocracy checks for submitted reviews after the pull request is closed or merged.
 
 How many points you earn per contribution depends on several factors.
 Start working and you'll figure out for yourself which products pay
