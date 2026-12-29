@@ -17,6 +17,15 @@ The higher the value of **anger**, the more severely we punish mistakes, for exa
   for making too long code reviews.
 If you want to discipline your team, increase the anger.
 
+For example, the [bug resolution rule] deducts half the anger level
+  in points per day of delay, up to 20 points.
+The final award for resolving a bug stays between 4 and 16 points.
+In [this example], a 22-day delay cost 11 of the 12 base points.
+The minimum added 3 points back, so the developer earned 4.
+
+[bug resolution rule]: https://github.com/zerocracy/fbe/blob/master/assets/bylaws/resolved-bug-was-rewarded.fe.liquid
+[this example]: https://github.com/zerocracy/fbe/issues/1119#issuecomment-7933614194
+
 The higher the value of **paranoia**, the higher the quality bar, for example
   we demand shorter pull requests
   and
