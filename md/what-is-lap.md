@@ -8,6 +8,8 @@ In the [project management plan], look for `love` under `cost`,
   `anger` under `hr`, and `paranoia` under `quality`.
 Each can be changed independently.
 
+[project management plan]: https://github.com/zerocracy/fbe/blob/master/assets/pmp.xml
+
 The higher the **love**, the more rewards we give for doing good, for example
   for fixing bugs,
   for resolving issues,
@@ -30,5 +32,3 @@ The higher the value of **paranoia**, the higher the quality bar, for example
 When you start a project, we suggest using higher values of love.
 When the project is running at full speed, lower the love and increase the anger.
 When it's in the maintenance phase, keep the love at the minimum and increase the paranoia.
-
-[project management plan]: https://github.com/zerocracy/fbe/blob/master/assets/pmp.xml
