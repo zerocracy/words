@@ -21,6 +21,21 @@ Each point is equal to one US dollar, debited to your Zerocracy account.
 You can [withdraw] your funds at any time to
   your [USDT][USDT] in [ERC-20][ERC-20] address.
 
+How many points you earn per contribution depends on several factors.
+Start working and you'll figure out for yourself which products pay
+  more and faster.
+
+[issues]: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
+[labels]: https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels
+[code reviews]: https://github.com/features/code-review
+[pull requests]: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
+[paid by result]: https://www.yegor256.com/2015/07/21/hourly-pay-modern-slavery.html
+[remotely]: https://www.yegor256.com/2016/08/05/distributed-teams-are-higher-quality.html
+[meetings]: https://www.yegor256.com/2015/07/13/meetings-are-legalized-robbery.html
+[bug reports]: https://www.yegor256.com/2017/05/23/unlimited-number-of-bugs.html
+
+## Reporting a Bug
+
 Before reporting a bug, search the project's issues for the same problem.
 If you find a match, add your reproduction steps to that discussion.
 For a new report, include what you did, what you expected,
@@ -29,20 +44,9 @@ The [reporting rule][accepted-report] rewards an accepted bug report.
 If the team rejects an issue, the [rejection rule][rejected-report]
   can deduct points from the reporter.
 
-How many points you earn per contribution depends on several factors.
-Start working and you'll figure out for yourself which products pay
-  more and faster.
-
-[issues]: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
-[labels]: https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels
 [accepted-report]: https://github.com/zerocracy/fbe/blob/master/assets/bylaws/bug-report-was-rewarded.fe.liquid
 [rejected-report]: https://github.com/zerocracy/fbe/blob/master/assets/bylaws/dud-was-punished.fe.liquid
-[code reviews]: https://github.com/features/code-review
-[pull requests]: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
-[paid by result]: https://www.yegor256.com/2015/07/21/hourly-pay-modern-slavery.html
-[remotely]: https://www.yegor256.com/2016/08/05/distributed-teams-are-higher-quality.html
-[meetings]: https://www.yegor256.com/2015/07/13/meetings-are-legalized-robbery.html
-[bug reports]: https://www.yegor256.com/2017/05/23/unlimited-number-of-bugs.html
+
 [earn]: https://www.yegor256.com/2018/07/24/bugs-or-pull-requests.html
 [similar]: https://www.yegor256.com/2014/04/17/how-xdsd-is-different.html
 [list]: https://www.zerocracy.com/dash
