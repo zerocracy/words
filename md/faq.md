@@ -68,8 +68,15 @@ This rapid, [continuous][4builds] feedback loop results
   in higher overall [quality],
   fewer defects, and a healthier, more maintainable codebase.
 
-**How Does Zerocracy Track Work Progress?**
+<!--
+**What Fees or Commissions Does Zerocracy Charge?**
 <br/>
+TBD...
+
+-->
+
+## How Does Zerocracy Track Work Progress?
+
 The [judges-action] collects activity from the project's GitHub repositories.
 Open the project's vitals report to see which repositories are covered.
 Use the Quantity of Deliverables chart to follow output over time.
@@ -78,9 +85,6 @@ For an individual contribution, expand the programmer's awards in the weekly
 You can try both views in the [Objectionary report][vitals].
 
 <!--
-**What Fees or Commissions Does Zerocracy Charge?**
-<br/>
-TBD...
 
 **What If a Task Takes Longer than Expected?**
 <br/>
