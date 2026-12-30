@@ -39,7 +39,8 @@ Zerocracy will then automatically convert their points into
   **payments**—transferred directly from your account to theirs, with no commission.
 
 Ready to start?
-Fill out [this form][cfp] and we help from there.
+Sign in to Zerocracy with GitHub, then open the [project form][cfp]
+  and tell us about your project.
 Still have questions? Read our [FAQ].
 
 [measure-or-not]: https://www.yegor256.com/2020/06/23/individual-performance-metrics.html
