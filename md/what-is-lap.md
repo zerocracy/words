@@ -14,7 +14,8 @@ The higher the value of **anger**, the more severely we punish mistakes, for exa
   for submitting too long pull requests,
   for taking too much time to resolve issues,
   and
-  for making too long code reviews.
+  for opening a pull request from a branch whose name does not follow
+  the [ticket-number convention](https://www.yegor256.com/2014/04/15/github-guidelines.html#2-branch).
 If you want to discipline your team, increase the anger.
 
 The higher the value of **paranoia**, the higher the quality bar, for example
