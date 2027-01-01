@@ -3,6 +3,13 @@
 The system of rewards and punishments is configured by three
   parameters: love (0..4), anger (0..4), and paranoia (1..4).
 
+If your project leaves these settings unspecified, all three start at 2.
+In the [project management plan], look for `love` under `cost`,
+  `anger` under `hr`, and `paranoia` under `quality`.
+Each can be changed independently.
+
+[project management plan]: https://github.com/zerocracy/fbe/blob/master/assets/pmp.xml
+
 The higher the **love**, the more rewards we give for doing good, for example
   for fixing bugs,
   for resolving issues,
