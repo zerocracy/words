@@ -21,6 +21,10 @@ A branch name outside this convention can cost you contribution points.
 Our management style is very [similar] to what you might find
   in open source projects—but with [monetary] rewards.
 
+To submit a code review, open the **Files changed** tab on another contributor's
+  pull request and [submit your review][code reviews] there.
+Zerocracy checks for submitted reviews after the pull request is closed or merged.
+
 Once 1) your [pull request][pull requests] is **merged**,
   2) you have [submitted][code reviews] a **code review**,
   or 3) your [issue][issues] is **accepted**
@@ -36,7 +40,7 @@ Start working and you'll figure out for yourself which products pay
 
 [issues]: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
 [labels]: https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels
-[code reviews]: https://github.com/features/code-review
+[code reviews]: https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request#submitting-your-review
 [pull requests]: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
 [paid by result]: https://www.yegor256.com/2015/07/21/hourly-pay-modern-slavery.html
 [remotely]: https://www.yegor256.com/2016/08/05/distributed-teams-are-higher-quality.html
