@@ -42,6 +42,20 @@ Start working and you'll figure out for yourself which products pay
 [remotely]: https://www.yegor256.com/2016/08/05/distributed-teams-are-higher-quality.html
 [meetings]: https://www.yegor256.com/2015/07/13/meetings-are-legalized-robbery.html
 [bug reports]: https://www.yegor256.com/2017/05/23/unlimited-number-of-bugs.html
+
+## Reporting a Bug
+
+Before reporting a bug, search the project's issues for the same problem.
+If you find a match, add your reproduction steps to that discussion.
+For a new report, include what you did, what you expected,
+  and what happened instead.
+The [reporting rule][accepted-report] rewards an accepted bug report.
+If the team rejects an issue, the [rejection rule][rejected-report]
+  can deduct points from the reporter.
+
+[accepted-report]: https://github.com/zerocracy/fbe/blob/master/assets/bylaws/bug-report-was-rewarded.fe.liquid
+[rejected-report]: https://github.com/zerocracy/fbe/blob/master/assets/bylaws/dud-was-punished.fe.liquid
+
 [earn]: https://www.yegor256.com/2018/07/24/bugs-or-pull-requests.html
 [similar]: https://www.yegor256.com/2014/04/17/how-xdsd-is-different.html
 [list]: https://www.zerocracy.com/dash
