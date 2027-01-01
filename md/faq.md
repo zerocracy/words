@@ -73,9 +73,18 @@ This rapid, [continuous][4builds] feedback loop results
 <br/>
 TBD...
 
-**How Does Zerocracy Track Work Progress?**
-<br/>
-TBD...
+-->
+
+## How Does Zerocracy Track Work Progress?
+
+The [judges-action] collects activity from the project's GitHub repositories.
+Open the project's vitals report to see which repositories are covered.
+Use the Quantity of Deliverables chart to follow output over time.
+For an individual contribution, expand the programmer's awards in the weekly
+  table to see the reason and the issue or pull request it refers to.
+You can try both views in the [Objectionary report][vitals].
+
+<!--
 
 **What If a Task Takes Longer than Expected?**
 <br/>
