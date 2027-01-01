@@ -34,6 +34,23 @@ How many points you earn per contribution depends on several factors.
 Start working and you'll figure out for yourself which products pay
   more and faster.
 
+## Reading a Score Notification
+
+Check whom the GitHub comment mentions and which activity it rewards.
+For example, the author of [this bug report][report-example] earned 18 points.
+The developer who [fixed the bug][fix-example] earned 24 points.
+
+The **running score** in each comment is that person's cumulative score.
+It links to the project's contribution report.
+To check a payment, open your [Zerocracy account][account].
+Projects can use points for [gamification alone][funding],
+  so a score by itself doesn't confirm a transfer.
+
+[report-example]: https://github.com/zerocracy/pages-action/issues/1433#issuecomment-6695211607
+[fix-example]: https://github.com/zerocracy/pages-action/pull/1462#issuecomment-8165184741
+[account]: https://www.zerocracy.com/
+[funding]: https://www.zerocracy.com/how-it-works
+
 [issues]: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
 [labels]: https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels
 [code reviews]: https://github.com/features/code-review
