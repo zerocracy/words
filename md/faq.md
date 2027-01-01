@@ -37,6 +37,9 @@ After the merge, our system [automatically][0pdd] scans the repository,
   new separate [tasks][microtasking].
 This way, task size stays consistent, developers stay productive,
   and payments remain predictable and fair.
+To create a GitHub issue for each new puzzle,
+  [set up 0pdd] with a webhook for `push` events in your repository.
+For a private repository, also invite `@0pdd` as a collaborator.
 
 ## How Are Budgets Controlled on Zerocracy Projects?
 
@@ -136,6 +139,7 @@ However, if you have a reasonably big team, we can create an integration
 [judges-action]: https://github.com/zerocracy/judges-action
 [PDD]: https://www.yegor256.com/2010/03/04/pdd.html
 [0pdd]: https://www.yegor256.com/2017/04/05/pdd-in-action.html
+[set up 0pdd]: https://github.com/yegor256/0pdd#readme
 [roles]: https://www.yegor256.com/2016/07/10/software-project-roles.html
 [Uber]: https://www.uber.com
 [vitals]: https://www.eolang.org/zerocracy/objectionary-vitals.html
