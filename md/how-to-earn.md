@@ -5,9 +5,13 @@ If you're a programmer interested in working [remotely] and
 
 After logging in, you'll see a [list] of currently funded
   products under development.
-Simply jump into any of their GitHub repositories and start
-  submitting [pull requests] or [bug reports].
-There's no need to onboard, attend [meetings], or discuss requirements.
+If a repository welcomes direct contributions, check its guidelines.
+You can submit [pull requests] or [bug reports] without attending [meetings].
+
+Some teams [select freelancers][selection] before they start work.
+If a product asks you to sign a non-disclosure agreement (NDA) to apply,
+  the team can then review your GitHub history and Zerocracy profile
+  before deciding whom to invite.
 
 Before opening a pull request, find the issue your change addresses in the
   project's GitHub repository.
@@ -45,6 +49,7 @@ Start working and you'll figure out for yourself which products pay
 [earn]: https://www.yegor256.com/2018/07/24/bugs-or-pull-requests.html
 [similar]: https://www.yegor256.com/2014/04/17/how-xdsd-is-different.html
 [list]: https://www.zerocracy.com/dash
+[selection]: https://www.zerocracy.com/faq
 [monetary]: https://www.yegor256.com/2014/09/24/why-monetary-awards-dont-work.html
 [ERC-20]: https://ethereum.org/en/developers/docs/standards/tokens/erc-20/
 [USDT]: https://en.wikipedia.org/wiki/Tether_(cryptocurrency)
